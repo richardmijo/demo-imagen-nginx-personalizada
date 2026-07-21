@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi imagen Docker</title>
+  <style>
+    *{box-sizing:border-box} body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:Arial,sans-serif;background:linear-gradient(135deg,#0f172a,#1d4ed8);color:white;padding:24px}
+    .card{max-width:760px;width:100%;padding:42px;border-radius:24px;background:rgba(255,255,255,.12);box-shadow:0 20px 60px rgba(0,0,0,.35);backdrop-filter:blur(10px);text-align:center}
+    h1{font-size:clamp(32px,6vw,58px);margin:0 0 14px}.ok{display:inline-block;padding:8px 14px;border-radius:999px;background:#22c55e;color:#052e16;font-weight:bold;margin-bottom:22px}
+    .flow{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:28px 0}.flow span{padding:10px 14px;border-radius:12px;background:rgba(255,255,255,.14)}
+    code{display:block;margin-top:24px;padding:16px;border-radius:12px;background:#020617;text-align:left;overflow:auto;color:#a7f3d0}
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="ok">✓ Contenedor funcionando</div>
+    <h1>Mi primera imagen personalizada</h1>
+    <p>Esta página fue empaquetada dentro de una imagen Docker y puede publicarse automáticamente con GitHub Actions.</p>
+    <div class="flow"><span>GitHub</span><span>→</span><span>Actions</span><span>→</span><span>Docker Hub</span><span>→</span><span>docker run</span></div>
+    <code>docker run -d --name mi-web -p 8081:80 USUARIO/mi-web-actions:latest</code>
+  </main>
+</body>
+</html>
